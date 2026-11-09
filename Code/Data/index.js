@@ -712,8 +712,8 @@ const data = {
             name: "Bazylika św. Piotra 1",
             scale: 1.0,
             coor: [
-              41.9021892,
-              12.4551809
+              41.9022072,
+              12.4559158
             ],
             date: [
               2024
