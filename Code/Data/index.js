@@ -51,7 +51,67 @@ const data = {
         51.0,
         7.0
       ],
-      zoom: 7
+      zoom: 7,
+      "AMSTERDAM": {
+        coor: [
+          52.3592528,
+          4.8848847
+        ],
+        date: [
+          2025
+        ],
+        zoom: 13,
+        scale: 2.5,
+        gallery: []
+      },
+      "BERLIN": {
+        coor: [
+          52.5185843,
+          13.3996806
+        ],
+        date: [
+          2025
+        ],
+        zoom: 13,
+        scale: 2.5,
+        gallery: []
+      },
+      "BRUKSELA": {
+        coor: [
+          50.8466314,
+          4.3527263
+        ],
+        date: [
+          2025
+        ],
+        zoom: 13,
+        scale: 2.5,
+        gallery: []
+      },
+      "LUKSEMBURG": {
+        coor: [
+          49.6113026,
+          6.1296737
+        ],
+        date: [
+          2025
+        ],
+        zoom: 14,
+        scale: 2.5,
+        gallery: []
+      },
+      "PARYŻ": {
+        coor: [
+          48.8737745,
+          2.2950402
+        ],
+        date: [
+          2025
+        ],
+        zoom: 13,
+        scale: 2.5,
+        gallery: []
+      }
     },
     "GRECJA": {
       coor: [
