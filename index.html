@@ -456,6 +456,10 @@
 				position: fixed;
 			}
 
+			.map_hillshade {
+				mix-blend-mode: multiply;
+			}
+
 			.leaflet-control-zoom-in,
 			.leaflet-control-zoom-out {
 				display: none !important;
@@ -934,6 +938,7 @@
 			// @b Globals
 			//------------------------
 			let $map // leaflet map
+			let $hillshadeLayer = null // hillshade layer
 			let $countriesLayer = null // countries layer
 			let $distanceControl = null // distance control
 			let $activityControl = null // activity control
@@ -1051,6 +1056,7 @@
 				initResizer()
 				restoreState()
 				prepareMap()
+				prepareHillshade()
 				prepareCountries()
 				prepareData()
 				prepareDates()
@@ -2223,6 +2229,23 @@
 					})
 				}
 
+				Log.exit()
+			}
+
+			// @b Prepare hillshade
+			//------------------------
+			function prepareHillshade() {
+				Log.enter()
+				const HILLSHADE_URL =
+					'https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}.jpg'
+
+				$hillshadeLayer = L.tileLayer(HILLSHADE_URL, {
+					attribution: 'Hillshade © Esri',
+					className: 'map_hillshade',
+					opacity: 0.5,
+					maxNativeZoom: 15,
+					maxZoom: 19,
+				}).addTo($map)
 				Log.exit()
 			}
 
