@@ -13,7 +13,19 @@ const data = {
         57.6,
         18.8
       ],
-      zoom: 6
+      zoom: 6,
+      "WILNO": {
+        coor: [
+          54.6859063,
+          25.2868822
+        ],
+        date: [
+          2026
+        ],
+        zoom: 14,
+        scale: 2.5,
+        gallery: []
+      }
     },
     "Europa Środkowa": {
       coor: [
