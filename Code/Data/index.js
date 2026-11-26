@@ -14,6 +14,18 @@ const data = {
         18.8
       ],
       zoom: 6,
+      "RYGA": {
+        coor: [
+          56.9473471,
+          24.1065654
+        ],
+        date: [
+          2026
+        ],
+        zoom: 14,
+        scale: 2.5,
+        gallery: []
+      },
       "WILNO": {
         coor: [
           54.6859063,
