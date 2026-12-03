@@ -14,10 +14,58 @@ const data = {
         18.8
       ],
       zoom: 6,
+      "HELSINKI": {
+        coor: [
+          60.1703383,
+          24.9511783
+        ],
+        date: [
+          2026
+        ],
+        zoom: 14,
+        scale: 2.5,
+        gallery: []
+      },
+      "KOPENHAGA": {
+        coor: [
+          55.6764117,
+          12.5816967
+        ],
+        date: [
+          2026
+        ],
+        zoom: 14,
+        scale: 2.5,
+        gallery: []
+      },
       "RYGA": {
         coor: [
           56.9473471,
           24.1065654
+        ],
+        date: [
+          2026
+        ],
+        zoom: 14,
+        scale: 2.5,
+        gallery: []
+      },
+      "SZTOKHOLM": {
+        coor: [
+          59.3268583,
+          18.0546083
+        ],
+        date: [
+          2026
+        ],
+        zoom: 14,
+        scale: 2.5,
+        gallery: []
+      },
+      "TALLIN": {
+        coor: [
+          59.4374383,
+          24.7448017
         ],
         date: [
           2026
