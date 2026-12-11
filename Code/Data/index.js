@@ -4108,6 +4108,18 @@ const data = {
           },
           {
             catg: "Z",
+            name: "Park Kolejowy",
+            scale: 1.0,
+            coor: [
+              50.0598717,
+              19.9476583
+            ],
+            date: [
+              2025
+            ]
+          },
+          {
+            catg: "Z",
             name: "Park Kościuszki",
             scale: 1.0,
             coor: [
