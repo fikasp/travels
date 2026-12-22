@@ -6,7 +6,19 @@ const data = {
         44.0,
         22.4
       ],
-      zoom: 7
+      zoom: 7,
+      "SKOPJE": {
+        coor: [
+          41.9980233,
+          21.43449
+        ],
+        date: [
+          2025
+        ],
+        zoom: 13,
+        scale: 2.5,
+        gallery: []
+      }
     },
     "Europa Północna": {
       coor: [
@@ -22,7 +34,7 @@ const data = {
         date: [
           2026
         ],
-        zoom: 14,
+        zoom: 13,
         scale: 2.5,
         gallery: []
       },
@@ -34,7 +46,7 @@ const data = {
         date: [
           2026
         ],
-        zoom: 14,
+        zoom: 13,
         scale: 2.5,
         gallery: []
       },
@@ -46,7 +58,7 @@ const data = {
         date: [
           2026
         ],
-        zoom: 14,
+        zoom: 13,
         scale: 2.5,
         gallery: []
       },
@@ -58,7 +70,7 @@ const data = {
         date: [
           2026
         ],
-        zoom: 14,
+        zoom: 13,
         scale: 2.5,
         gallery: []
       },
@@ -70,7 +82,7 @@ const data = {
         date: [
           2026
         ],
-        zoom: 14,
+        zoom: 13,
         scale: 2.5,
         gallery: []
       },
@@ -82,7 +94,7 @@ const data = {
         date: [
           2026
         ],
-        zoom: 14,
+        zoom: 13,
         scale: 2.5,
         gallery: []
       }
@@ -93,13 +105,13 @@ const data = {
         15.8
       ],
       zoom: 7,
-      "WIEDEŃ": {
+      "BRATYSŁAWA": {
         coor: [
-          48.1991634,
-          16.371624
+          48.1433389,
+          17.1009056
         ],
         date: [
-          2019
+          2026
         ],
         zoom: 13,
         scale: 2.5,
@@ -112,6 +124,42 @@ const data = {
         ],
         date: [
           2013
+        ],
+        zoom: 13,
+        scale: 2.5,
+        gallery: []
+      },
+      "LUBLANA": {
+        coor: [
+          46.0502883,
+          14.50555
+        ],
+        date: [
+          2026
+        ],
+        zoom: 13,
+        scale: 2.5,
+        gallery: []
+      },
+      "WIEDEŃ": {
+        coor: [
+          48.1991634,
+          16.371624
+        ],
+        date: [
+          2019
+        ],
+        zoom: 13,
+        scale: 2.5,
+        gallery: []
+      },
+      "ZAGRZEB": {
+        coor: [
+          45.8062483,
+          15.9786933
+        ],
+        date: [
+          2026
         ],
         zoom: 13,
         scale: 2.5,
@@ -190,7 +238,79 @@ const data = {
         38.85,
         22.0
       ],
-      zoom: 8
+      zoom: 8,
+      "ATENY": {
+        coor: [
+          37.9716033,
+          23.7259183
+        ],
+        date: [
+          2025
+        ],
+        zoom: 13,
+        scale: 2.5,
+        gallery: []
+      },
+      "Saloniki": {
+        coor: [
+          40.63726,
+          22.9455667
+        ],
+        date: [
+          2025
+        ],
+        zoom: 14,
+        scale: 1.5,
+        gallery: []
+      },
+      "Delfy": {
+        coor: [
+          38.4827033,
+          22.50168
+        ],
+        date: [
+          2025
+        ],
+        zoom: 16,
+        scale: 1.0,
+        gallery: []
+      },
+      "Itea": {
+        coor: [
+          38.4299133,
+          22.4285117
+        ],
+        date: [
+          2025
+        ],
+        zoom: 16,
+        scale: 1.0,
+        gallery: []
+      },
+      "Meteory": {
+        coor: [
+          39.72168,
+          21.6318933
+        ],
+        date: [
+          2025
+        ],
+        zoom: 16,
+        scale: 1.0,
+        gallery: []
+      },
+      "Olimpia": {
+        coor: [
+          37.6379783,
+          21.6297133
+        ],
+        date: [
+          2025
+        ],
+        zoom: 16,
+        scale: 1.0,
+        gallery: []
+      }
     },
     "HISZPANIA": {
       coor: [
@@ -219,7 +339,7 @@ const data = {
           2019
         ],
         zoom: 13,
-        scale: 2.0,
+        scale: 1.5,
         gallery: [
           {
             catg: "H",
@@ -744,7 +864,7 @@ const data = {
           2019
         ],
         zoom: 13,
-        scale: 1.0,
+        scale: 1.5,
         gallery: []
       },
       "Walencja": {
@@ -756,7 +876,7 @@ const data = {
           2019
         ],
         zoom: 13,
-        scale: 1.0,
+        scale: 1.5,
         gallery: []
       }
     },
@@ -1122,6 +1242,66 @@ const data = {
             ]
           }
         ]
+      },
+      "Asyż": {
+        coor: [
+          43.0745385,
+          12.6074231
+        ],
+        date: [
+          2024
+        ],
+        zoom: 16,
+        scale: 1.0,
+        gallery: []
+      },
+      "Florencja": {
+        coor: [
+          43.7695714,
+          11.2555307
+        ],
+        date: [
+          2024
+        ],
+        zoom: 13,
+        scale: 1.5,
+        gallery: []
+      },
+      "Neapol": {
+        coor: [
+          40.838461,
+          14.2492408
+        ],
+        date: [
+          2024
+        ],
+        zoom: 13,
+        scale: 1.5,
+        gallery: []
+      },
+      "San Marino": {
+        coor: [
+          43.934773,
+          12.4497628
+        ],
+        date: [
+          2024
+        ],
+        zoom: 15,
+        scale: 1.0,
+        gallery: []
+      },
+      "Wenecja": {
+        coor: [
+          45.4335244,
+          12.3397118
+        ],
+        date: [
+          2024
+        ],
+        zoom: 15,
+        scale: 1.5,
+        gallery: []
       }
     }
   },
