@@ -1635,6 +1635,8 @@
 
 			// @b Set emblem
 			//------------------------
+			let $emblemRequest = 0
+
 			function setEmblem() {
 				Log.enter($selectPlace.value)
 
@@ -1645,29 +1647,52 @@
 				if (
 					(range == ranges.EUROPE.key && place == modes.ALL.key) ||
 					range == ranges.MOUNTAINS.key ||
-					// range == ranges.WORLD.key ||
 					region == modes.ALL.key ||
 					region == ''
 				) {
 					$headerEmblem.classList.add('none')
-				} else {
-					$headerEmblem.classList.remove('none')
+					$headerEmblem.removeAttribute('src')
+					Log.exit()
+					return
+				}
 
-					const capitalizedPlace = capitalizeName(place)
-					const capitalizedRegion = capitalizeName(region)
+				const capitalizedPlace = capitalizeName(place)
+				const capitalizedRegion = capitalizeName(region)
 
-					let path = ''
-					let folderRoot = range == ranges.EUROPE.key ? 'Świat' : 'Polska'
+				let path = ''
+				let folderRoot = range == ranges.EUROPE.key ? 'Świat' : 'Polska'
 
-					if (place !== modes.ALL.key) {
-						path = `${folderRoot}/${capitalizedRegion}/${capitalizedPlace}/${capitalizedPlace}.gif`
-					} else if (region !== '') {
-						path = `${folderRoot}/${capitalizedRegion}/${capitalizedRegion}.gif`
-					}
+				if (place !== modes.ALL.key) {
+					path = `${folderRoot}/${capitalizedRegion}/${capitalizedPlace}/${capitalizedPlace}.gif`
+				} else if (region !== '') {
+					path = `${folderRoot}/${capitalizedRegion}/${capitalizedRegion}.gif`
+				}
+
+				// Hide and clear the previous emblem
+				$headerEmblem.classList.add('none')
+				$headerEmblem.removeAttribute('src')
+
+				// Prevent outdated requests from replacing the current emblem
+				const request = ++$emblemRequest
+
+				const image = new Image()
+
+				image.onload = () => {
+					if (request !== $emblemRequest) return
 
 					$headerEmblem.setAttribute('src', path)
 					$headerEmblem.setAttribute('alt', 'Herb')
+					$headerEmblem.classList.remove('none')
 				}
+
+				image.onerror = () => {
+					if (request !== $emblemRequest) return
+
+					$headerEmblem.classList.add('none')
+				}
+
+				image.src = path
+
 				Log.exit()
 			}
 
@@ -1718,7 +1743,7 @@
 				updateData()
 				logSelects()
 				saveState()
-				updateUrl() 
+				updateUrl()
 				Log.exit()
 				Log.end()
 			}
@@ -1742,7 +1767,7 @@
 				updateData()
 				logSelects()
 				saveState()
-				updateUrl() 
+				updateUrl()
 				Log.exit()
 				Log.end()
 			}
